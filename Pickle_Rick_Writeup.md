@@ -11,8 +11,8 @@ Index.html:
 
 Robots.txt:
 
-  Always check if there is a robots.txt even if the DirBuster wont detect it or any other program
-  the thing you found might be the password for the login page
+  Always check if there is a robots.txt
+  The thing you found might be the password for the login page lol **owo**
 
 
 After that go to the login page http://<ip>/login.php
