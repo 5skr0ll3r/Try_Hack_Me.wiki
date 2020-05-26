@@ -2,7 +2,7 @@
 
 # Pickle_Rick Room
 
-As it says it self it's a <webserver> so we dont have to nmap if we dont want to,
+As it says it self it's a **webserver** so we dont have to nmap if we dont want to,
 but feel free to try 
 
 Index.html:
