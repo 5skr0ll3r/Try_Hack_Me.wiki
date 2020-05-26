@@ -21,12 +21,12 @@ try ls to see what file exist
 
 ### First_Ingredient:
 
-  To see the content of the file type:
+  To see the content of the file, type:
 
     base64 Sup3rS3cretPickl3Ingred.txt | base64 --decode    
 
-The second ingridiant is in another directory you can ls ../.. and see what other directories exist
-The one we want is the rick directory in home ../../../home/rick/
+The second ingridiant is in another directory, you can ls ../.. and see what other directories exist
+The file we want is the rick directory in home ../../../home/rick/
 So..
 
 ### Second_Ingrediant:
