@@ -12,7 +12,7 @@ Index.html:
 Robots.txt:
 
   Always check if there is a robots.txt
-  The thing you found might be the password for the login page lol **owo**
+  The thing you found might be the password for the login page o_-
 
 
 After that go to the login page http://<ip>/login.php
