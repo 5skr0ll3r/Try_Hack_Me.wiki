@@ -36,7 +36,7 @@ So..
 Now The third ingr is in the root directory
 But dont worry theres no pass for sudo if you do: 
 
-  sudo -l 
+  `sudo -l `
 
     Output:
         Matching Defaults entries for www-data on ip-10-10-81-23.eu-west-1.compute.internal:
