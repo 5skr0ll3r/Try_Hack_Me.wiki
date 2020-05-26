@@ -1,1 +1,3 @@
-Welcome to the Try_Hack_Me wiki!
+Welcome to my Try_Hack_Me writeups!
+
+-_- Follow me
