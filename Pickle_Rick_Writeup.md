@@ -2,8 +2,13 @@
 
 # Pickle_Rick Room
 
-As it says it self it's a **webserver** so we dont have to nmap if we dont want to,
-but feel free to try 
+As it says it self it's a **webserver** so we can check on what port the website runs with nmap
+
+    `nmap -Pn -vv <target_ip>`
+
+After that open the website in the browser 
+
+    `http://<targert_ip>:<port>`
 
 ### Index.html:
 
