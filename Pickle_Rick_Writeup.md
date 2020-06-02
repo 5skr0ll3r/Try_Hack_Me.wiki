@@ -4,11 +4,11 @@
 
 As it says it self it's a **webserver** so we can check on what port the website runs with nmap
 
-    `nmap -Pn -vv <target_ip>`
+    nmap -Pn -vv <target_ip>
 
 After that open the website in the browser 
 
-    `http://<targert_ip>:<port>`
+    http://<targert_ip>:<port>
 
 ### Index.html:
 
