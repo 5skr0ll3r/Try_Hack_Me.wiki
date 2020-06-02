@@ -13,6 +13,7 @@ After that open the website in the browser
 ### Index.html:
 
   Check source code for Username
+  Now its better if you run a program like dirbuster but you can do some diging yourself
 
 ### Robots.txt:
 
@@ -20,8 +21,8 @@ After that open the website in the browser
   The thing you found might be the password for the login page
 
 
-After that go to the login page http://<ip>/login.php
-You can now exec commands on the machine
+After that go to the login page `http://<ip>/login.php`
+You can now execute commands on the machine
 try ls to see what file exist
 
 ### First_Ingredient:
