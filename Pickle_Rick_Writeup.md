@@ -18,7 +18,7 @@ After that open the website in the browser
 ### Robots.txt:
 
   Always check if there is a robots.txt
-  The thing you found might be the password for the login page
+  The thing you found is the password for the login page
 
 
 After that go to the login page `http://<ip>/login.php`
@@ -27,12 +27,12 @@ try ls to see what file exist
 
 ### First_Ingredient:
 
-  To see the content of the file, type:
+  To see the content of the current directory type:
 
     base64 Sup3rS3cretPickl3Ingred.txt | base64 --decode    
 
-The second ingridiant is in another directory, you can ls ../.. and see what other directories exist
-The file we want is the rick directory in home ../../../home/rick/
+The second ingridiant is in another directory, you can `ls ../..` and see what other directories exist
+The file we want is in user rick `../../../home/rick/`
 So..
 
 ### Second_Ingrediant:
@@ -40,7 +40,7 @@ So..
     base64 ../../../home/rick/'second ingredients' | base64 --decode
 
 Now The third ingr is in the root directory
-But dont worry theres no pass for sudo if you do: 
+But dont worry theres no pass for sudo and you can check it if you do: 
 
   `sudo -l `
 
@@ -51,7 +51,7 @@ But dont worry theres no pass for sudo if you do:
         User www-data may run the following commands on ip-10-10-81-23.eu-west-1.compute.internal:
         **(ALL) NOPASSWD: ALL**
 
-Now that we know we can use sudo..
+Now that we know (we could know from the beginning) we can use sudo..
 
 ### Third_And_Final_Ingrediant:
 
