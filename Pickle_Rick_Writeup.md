@@ -1,4 +1,4 @@
-[TryHackMe](https://tryhackme.com)
+[Pickle_Rick_TryHackMe](https://tryhackme.com/room/picklerick)
 
 # Pickle_Rick Room
 
