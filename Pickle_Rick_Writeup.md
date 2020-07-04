@@ -23,7 +23,7 @@ After that open the website in the browser
 
 After that go to the login page `http://<ip>/login.php`
 You can now execute commands on the machine
-try ls to see what file exist
+try `ls` to see what files exist
 
 ### First_Ingredient:
 
