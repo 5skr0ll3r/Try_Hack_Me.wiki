@@ -55,7 +55,7 @@ As wordlist now, use newp.txt
 We gonna guess the name elliot cause why not or use the newp.txt as the name_list and the pass_list (it might take a while): 
 `wpscan --url <http://<ip>:80/wp-login.php> -U <name_list> -P <pass_list> `
 
-Creds: Name: elliot Pass:ER28-0652
+Creds: `Name: elliot Pass:ER28-0652`
 
 
 After login go in Appearance > Editor > 404 Template:
