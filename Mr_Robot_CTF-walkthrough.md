@@ -28,7 +28,7 @@ flag 1 is in:
 ##### File fsocity.dic found in `http://<machine_ip>/fsocity.dic` is a wordlist and using wpscan we can brute force the login page found with the nmap scan:
 `http://<ip>:80/wp-login.php`
 
-If you open fsocity.dic you will notice that the file has too many lines and some of them are duplicatesto fix this with some help from stackoverflow i made a python program that removes all duplicates
+If you open fsocity.dic you will notice that the file has too many lines and some of them are duplicates to fix this with some help from stackoverflow i made a python scipt that removes all duplicates
 
 ```
 outfile = 'newp.txt'
