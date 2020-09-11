@@ -51,7 +51,7 @@ outfile.close()
 Run it: `python3 <name_of the_file>`
 As wordlist now, use newp.txt
 
-We gonna guess the name elliot cause why not or use the newp.txt as a name_list and a pass_list (it might take a while): 
+We gonna guess the name elliot cause why not or use the newp.txt as the name_list and the pass_list (it might take a while): 
 `wpscan --url <http://<ip>:80/wp-login.php> -U <name_list> -P <pass_list> `
 
 
