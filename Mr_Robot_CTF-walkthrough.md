@@ -19,7 +19,7 @@ Checking robots.txt we find 2 link references:
 `fsocity.dic`
 `key-1-of-3.txt`
 
-flag 1 is in:
+flag 1:
 `http://<machine_ip>/key-1-of-3.txt`
 
 `073403c8a58a1f80d943455fb30724b9`
