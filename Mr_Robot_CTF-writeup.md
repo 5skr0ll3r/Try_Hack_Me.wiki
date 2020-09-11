@@ -62,7 +62,7 @@ After login go in Appearance > Editor > 404 Template:
 Delete code and put shell code i used:
 `http://pentestmonkey.net/tools/web-shells/php-reverse-shell`
 
-##### Start NetCat:
+##### Start NetCat Listener:
 
 `nc -lnvp <port_used_in_shell>`
 
