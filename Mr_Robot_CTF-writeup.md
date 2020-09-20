@@ -63,6 +63,8 @@ After logging in, go in Appearance > Editor > 404 Template:
 Delete code and put shell code, i used:
 `http://pentestmonkey.net/tools/web-shells/php-reverse-shell`
 
+In the code, change the ip to your [ip](https://tryhackme.com/access) and the port number to 4444
+
 ##### Start NetCat Listener:
 
 `nc -lnvp <port_used_in_shell>`
