@@ -58,8 +58,9 @@ We gonna guess the name elliot cause why not or use the newp.txt as the name_lis
 Creds: `Name: elliot Pass:ER28-0652`
 
 
-After login go in Appearance > Editor > 404 Template:
-Delete code and put shell code i used:
+After logging in, go in Appearance > Editor > 404 Template:
+
+Delete code and put shell code, i used:
 `http://pentestmonkey.net/tools/web-shells/php-reverse-shell`
 
 ##### Start NetCat Listener:
