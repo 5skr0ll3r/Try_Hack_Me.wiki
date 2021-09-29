@@ -15,7 +15,7 @@
 `--script vuln` runs a script that looks for known vulnerabilities
 
 
-Checking robots.txt we find 2 link references:
+Checking robots.txt we find 2 files:
 `fsocity.dic`
 `key-1-of-3.txt`
 
