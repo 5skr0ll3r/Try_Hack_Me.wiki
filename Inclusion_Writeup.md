@@ -12,7 +12,7 @@ By pressing any View Details button the link takes this form:
 
 `/article?name=`
 
-The LFI Atack Page gives you where the `/ect/passwd` is exactly
+The LFI Atack Page gives you ahint by mentioning the `/ect/passwd`
 Full link should look like this:
 
 `http://<machine_ip>:<port>/article?name=../../../../etc/passwd`
@@ -71,7 +71,6 @@ After connecting just do:
 # But
 
 We dont have to even do this by the time we know a users name we can just use the LFI-attack 
-Since we have the path to etc we know that ther user is here `../../../../home/<username>`
 
 User Flag:
 
