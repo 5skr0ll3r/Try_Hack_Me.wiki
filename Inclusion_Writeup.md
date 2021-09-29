@@ -12,7 +12,7 @@ By pressing any View Details button the link takes this form:
 
 `/article?name=`
 
-The LFI Atack Page gives you ahint by mentioning the `/ect/passwd`
+The LFI Atack Page gives you a hint by mentioning the `/ect/passwd`
 Full link should look like this:
 
 `http://<machine_ip>:<port>/article?name=../../../../etc/passwd`
